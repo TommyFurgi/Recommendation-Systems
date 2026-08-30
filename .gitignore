@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+recsyslab*/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / archive junk
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Datasets (download separately — see lab notebooks)
+*.zip
+*.gz
+lab1/basket.csv
+lab3/socialmediadata-beeradvocate/
+lab4/MINDsmall_train/
+lab5/ml-latest-small/
+lab6/movies_graph/
+
+# Model / cache artifacts
+*.pt
+*.pth
+*.ckpt
+.nltk_data/
